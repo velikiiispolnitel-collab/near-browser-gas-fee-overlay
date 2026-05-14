@@ -1,0 +1,72 @@
+#near-gas-overlay {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 999999;
+  background: rgba(10, 10, 10, 0.95);
+  border: 1px solid #00c08b;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #e0e0e0;
+  min-width: 220px;
+  box-shadow: 0 4px 20px rgba(0, 192, 139, 0.2);
+  backdrop-filter: blur(10px);
+  transition: opacity 0.3s;
+}
+
+#near-gas-overlay .gas-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+#near-gas-overlay .gas-header h3 {
+  font-size: 13px;
+  color: #00c08b;
+  margin: 0;
+}
+
+#near-gas-overlay .gas-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+#near-gas-overlay .gas-label {
+  color: #888;
+}
+
+#near-gas-overlay .gas-value {
+  color: #fff;
+  font-weight: 600;
+}
+
+#near-gas-overlay .gas-value.low { color: #00c08b; }
+#near-gas-overlay .gas-value.medium { color: #ffaa00; }
+#near-gas-overlay .gas-value.high { color: #ff4444; }
+
+#near-gas-overlay .gas-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  line-height: 1;
+}
+
+#near-gas-overlay .gas-close:hover { color: #fff; }
+
+#near-gas-overlay .gas-timestamp {
+  font-size: 10px;
+  color: #555;
+  margin-top: 8px;
+  text-align: right;
+}
